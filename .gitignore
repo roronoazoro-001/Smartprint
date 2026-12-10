@@ -1,0 +1,8 @@
+target/
+data/
+logs/
+storage/uploads/
+*.tmp
+*.log
+.idea/
+.vscode/
